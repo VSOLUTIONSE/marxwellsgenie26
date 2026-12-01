@@ -33,6 +33,9 @@ export default function Footer() {
           <div className="font-serif text-base italic leading-5 text-gold-deep">And the rest, as they say, is love.</div>
           <div className="text-[8.5px] uppercase leading-3 tracking-[0.22em] text-muted">MG · 2026</div>
         </div>
+        <div className="mt-[22px] text-center text-[8.5px] uppercase leading-3 tracking-[0.22em] text-muted">
+          Designed by VaruSoft Technologies +2349014535419
+        </div>
       </div>
     </div>
   );

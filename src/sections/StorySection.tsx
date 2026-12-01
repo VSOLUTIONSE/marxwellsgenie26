@@ -17,8 +17,8 @@ const chapters: Chapter[] = [
     title: "A glance that lingered",
     body: (
       <>
-        It was my very first time attending Refresh in person, nearly two months after I joined the Votage. I wore
-        simplicity that day, never imagining it would be noticed. But a young man named Marxwell noticed. And he knew
+        It was my very first time attending Refresh in person, nearly two months after I joined the Votage. I looked so
+        simple that day, never imagining it would be noticed. But a young man named Marxwell noticed. And he knew
         he needed to tap from my overflowing wells of joy. The joy I exude, he says, is{" "}
         <em className={highlight}>beautiful, pure and sincere.</em>
       </>
